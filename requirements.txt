@@ -1,0 +1,4 @@
+crewai[anthropic]>=1.0
+pydantic>=2
+requests
+beautifulsoup4

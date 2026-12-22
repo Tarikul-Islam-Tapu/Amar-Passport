@@ -1,0 +1,62 @@
+{
+  "_meta": {
+    "description": "Local fallback database for Amar Passport. Used when live scraping of the e-Passport portal fails.",
+    "fees_include_vat": true,
+    "vat_rate": 0.15,
+    "currency": "BDT",
+    "official_source": "https://www.epassport.gov.bd/instructions/passport-fees"
+  },
+  "fees_2026": {
+    "48_pages": {
+      "5_years": {"regular": 4025, "express": 6325, "super_express": 8625},
+      "10_years": {"regular": 5750, "express": 8050, "super_express": 10350}
+    },
+    "64_pages": {
+      "5_years": {"regular": 6325, "express": 8625, "super_express": 12075},
+      "10_years": {"regular": 8050, "express": 10350, "super_express": 13800}
+    }
+  },
+  "required_docs": {
+    "adult": ["NID Card", "Application Summary", "Payment Slip"],
+    "minor_under_18": ["Birth Registration (English)", "Parents NID", "3R Photo"],
+    "government_staff": ["NOC (No Objection Certificate)", "NID"]
+  },
+  "policy_rules": {
+    "minor_max_age": 17,
+    "senior_min_age": 66,
+    "restricted_validity_years": 5,
+    "nid_or_brc_age_range": [18, 19],
+    "nid_mandatory_from_age": 20,
+    "photo_3r_below_age": 6
+  },
+  "delivery": {
+    "regular":       {"label": "Regular",       "label_bn": "সাধারণ (রেগুলার)",          "working_days": 15, "calendar_days": 21},
+    "express":       {"label": "Express",       "label_bn": "জরুরি (এক্সপ্রেস)",          "working_days": 7,  "calendar_days": 10},
+    "super_express": {"label": "Super Express", "label_bn": "অতীব জরুরি (সুপার এক্সপ্রেস)", "working_days": 2,  "calendar_days": 3}
+  },
+  "document_catalog_bn": {
+    "NID Card": "জাতীয় পরিচয়পত্র (NID)",
+    "NID": "জাতীয় পরিচয়পত্র (NID)",
+    "NID Card or Birth Registration (English)": "জাতীয় পরিচয়পত্র অথবা জন্ম নিবন্ধন সনদ (ইংরেজি)",
+    "Application Summary": "অনলাইন আবেদনের সারসংক্ষেপ (প্রিন্ট কপি)",
+    "Payment Slip": "ফি পরিশোধের রসিদ",
+    "Appointment Slip": "অ্যাপয়েন্টমেন্ট স্লিপ",
+    "Birth Registration (English)": "জন্ম নিবন্ধন সনদ (ইংরেজি)",
+    "Parents NID": "পিতা ও মাতার জাতীয় পরিচয়পত্র",
+    "3R Photo": "৩আর সাইজের ছবি (ল্যাব প্রিন্ট, ধূসর ব্যাকগ্রাউন্ড)",
+    "NOC (No Objection Certificate)": "অনাপত্তি সনদ (NOC)",
+    "GO (Government Order) / NOC": "সরকারি আদেশ (GO) / অনাপত্তি সনদ (NOC)",
+    "Profession Proof": "পেশার প্রমাণপত্র",
+    "Profession Proof (Employee ID or employment letter)": "পেশার প্রমাণপত্র (অফিস আইডি বা নিয়োগপত্র)",
+    "Student ID Card": "শিক্ষার্থী পরিচয়পত্র",
+    "Professional Registration Certificate": "পেশাগত নিবন্ধন সনদ",
+    "Trade License": "ট্রেড লাইসেন্স",
+    "PRL Order / Pension Book": "পিআরএল আদেশ / পেনশন বই",
+    "Marriage Certificate (Nikahnama)": "বিবাহ সনদ (নিকাহনামা)",
+    "Spouse NID": "স্বামী/স্ত্রীর জাতীয় পরিচয়পত্র",
+    "Divorce Certificate (Talaknama)": "তালাকনামা",
+    "Affidavit for Name Change + Newspaper Notice": "নাম পরিবর্তনের হলফনামা ও পত্রিকার বিজ্ঞপ্তি",
+    "Previous Passport (original + photocopy)": "পূর্বের পাসপোর্ট (মূল কপি ও ফটোকপি)",
+    "Legal Guardian Certificate (if parents unavailable)": "আইনগত অভিভাবকের সনদ (পিতা-মাতা না থাকলে)"
+  }
+}
