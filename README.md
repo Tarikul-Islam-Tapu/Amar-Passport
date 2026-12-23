@@ -7,7 +7,7 @@ A multi-agent system that reads an applicant's profile in plain English and prod
 
 | File | Purpose |
 |---|---|
-| `Amar_Passport.ipynb` | Colab-ready notebook version, split into explained sections |
+| `Amar_Passport.ipynb` | Colab-ready notebook version, split into explained sections (runs on free Gemini, `gemini/gemini-2.5-flash`) |
 | `amar_passport.py` | The whole system: scraper with fallback, rule engine, CrewAI tools, agents, tasks, CLI |
 | `VIDEO_SCRIPT.md` | Narration and screen plan for the workflow video |
 | `local_db.json` | Local fallback database: 2026 fees, required documents, policy rules, delivery times, Bangla names |
